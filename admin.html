@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Admin Kuliner Gading Serpong</title>
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#04211f;color:#f1fffa;color-scheme:dark;font:16px/1.5 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:24px 16px 60px}h1{font-size:28px;margin:0 0 16px}h2{margin:32px 0 12px;font-size:22px}h3{margin:0;font-size:20px}
+form{display:flex;gap:10px;flex-wrap:wrap;align-items:end}label{display:grid;gap:4px}input{font:inherit;height:46px;padding:0 12px;background:#0b3431;border:1px solid #1f5b55;color:inherit}
+button{font:inherit;font-weight:700;min-height:46px;padding:0 18px;border:0;cursor:pointer;background:#1f5b55;color:#fff}.ok{background:#8ff5e2;color:#06201e}.no{background:#ff6442;color:#240800}button:disabled{opacity:.5}
+article{background:#0b3431;padding:16px;margin-bottom:14px}dl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 12px;margin:10px 0}dt{color:#a9cfc7}dd{margin:0;white-space:pre-line;overflow-wrap:anywhere}a{color:#8ff5e2}
+.f{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.f img{height:170px;max-width:100%;object-fit:contain;background:#06201e}.b{display:flex;flex-wrap:wrap;gap:10px}#p{color:#ffd2c5;min-height:24px}
+.aset{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}.aset label{background:#0b3431;padding:12px;align-content:start}.aset img{width:100%;height:130px;object-fit:cover;background:#06201e}.aset img:not([src]){visibility:hidden}.aset small{color:#a9cfc7;font-size:14px}.aset input{height:auto;padding:8px;width:100%}
+</style></head><body><main><h1>Admin Kuliner Gading Serpong</h1>
+<form id="m"><label>Kata sandi admin<input id="s" type="password" autocomplete="current-password" required></label><button class="ok">Masuk</button></form><p id="p" role="status"></p><div id="isi"></div></main>
+<script src="/admin-foto.js"></script>
+<script>{
+const $=i=>document.getElementById(i),K={mie:'Bakmi',nusantara:'Nusantara',kopi:'Kopi',jepang:'Jepang & Korea',roti:'Roti & kue',seafood:'Seafood',chinese:'Chinese food',thai:'Thai & Vietnam',barat:'Western',es:'Es krim & teh',vege:'Vegetarian',pasar:'Pasar & jajan'};
+let sandi='',foto;const api=async(u,o={})=>{const r=await fetch(u,{...o,headers:{'x-admin':sandi,'content-type':'application/json'}});if(!r.ok)throw new Error((await r.json().catch(()=>({}))).error||'Gagal');return r};
+const E=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const kartu=(t,tayang)=>{const a=E('article');a.append(E('h3',t.toko));const d=E('dl');
+ [['Owner',t.owner],['Telepon','+'+t.telp+(t.tampilwa?' (ditampilkan sebagai tombol WA)':' (tidak ditampilkan)')],['Kategori',K[t.k]],['Menu',t.menu],['Alamat',t.alamat],['Google Maps',t.maps],['Menu babi',t.babi?'Ada':'Tidak disebut'],['Dikirim',new Date(t.waktu).toLocaleString('id-ID')]].forEach(([k,v])=>{d.append(E('dt',k));const x=E('dd',v||'-');if(k=='Google Maps'&&v){const l=E('a',v);l.href=v;l.target='_blank';l.rel='noopener';x.replaceChildren(l)}d.append(x)});
+ const f=E('div',null,'f');t.foto.forEach(async n=>{const i=E('img');i.alt=n.startsWith('menu')?'Foto menu':'Foto makanan';f.append(i);try{i.src=URL.createObjectURL(await(await api(`/api/foto?id=${t.id}&n=${n}`)).blob())}catch{}});
+ const b=E('div',null,'b');const T=(x,c,aksi)=>{const e=E('button',x,c);let yakin=aksi!='hapus';e.onclick=async()=>{if(!yakin){yakin=true;e.textContent='Yakin? Data dan foto dihapus permanen';return}b.querySelectorAll('button').forEach(z=>z.disabled=true);try{await api('/api/admin',{method:'POST',body:JSON.stringify({aksi,id:t.id})});$('p').textContent=aksi=='setuju'?t.toko+' disetujui. Tampil di website dalam beberapa menit.':t.toko+' dihapus.'}catch(x){$('p').textContent=x.message}muat()};b.append(e)};
+ if(!tayang)T('Setujui','ok','setuju');T(tayang?'Turunkan':'Tolak','no','hapus');a.append(d,f,b);return a};
+const muat=async()=>{const d=await(await api('/api/admin')).json();$('m').hidden=true;$('m').style.display='none';$('isi').replaceChildren(E('h2',`Menunggu persetujuan (${d.menunggu.length})`),...(d.menunggu.length?d.menunggu.map(t=>kartu(t)):[E('p','Tidak ada pendaftaran baru.')]),E('h2',`Sudah tayang (${d.tayang.length})`),...d.tayang.map(t=>kartu(t,1)),foto||(foto=fotoSitus(api)))};
+$('m').onsubmit=async e=>{e.preventDefault();sandi=$('s').value;$('p').textContent='';try{await muat();$('s').value=''}catch(x){$('p').textContent=x.message}};
+}</script></body></html>
