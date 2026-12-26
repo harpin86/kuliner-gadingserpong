@@ -12,6 +12,10 @@ Direktori kuliner Gading Serpong: https://kulinergadingserpong.biz.id
 | `api/` | Fungsi server di Vercel (pendaftaran, admin, foto) |
 | `bawaan/` | Foto bawaan, dipakai selama admin belum mengunggah gantinya |
 
+## Mengubah website
+
+Perubahan di branch `main` dipasang otomatis ke website oleh Vercel.
+
 ## Pengaturan di Vercel
 
 Isi di Settings > Environment Variables, jangan ditulis di repo ini:
