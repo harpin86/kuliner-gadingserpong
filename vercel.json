@@ -1,1 +1,1 @@
-{"cleanUrls":true,"rewrites":[{"source":"/foto/:n.jpg","destination":"/api/aset?n=:n"}]}
+{"cleanUrls":true,"rewrites":[{"source":"/foto/:n.jpg","destination":"/api/aset?n=:n"},{"source":"/mapserpong","destination":"https://peta-gading-serpong.vercel.app/mapserpong"},{"source":"/mapserpong/:path*","destination":"https://peta-gading-serpong.vercel.app/mapserpong/:path*"}]}
