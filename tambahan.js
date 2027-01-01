@@ -158,5 +158,5 @@ kopi|PIKA Pilates & Cafe=Kafe.
       maps: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(n + ' ' + a + ' Gading Serpong') });
   });
 });
-document.querySelector('footer .w').insertAdjacentHTML('beforeend', ' Sebagian data tempat: © kontributor <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL).');
+document.querySelector('footer .w')?.insertAdjacentHTML('beforeend', ' Sebagian data tempat: © kontributor <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL).');
 }
