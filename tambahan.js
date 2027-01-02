@@ -37,18 +37,17 @@ roti|Monsieur Spoon=Bakery Prancis.;Paris Baguette;Dynamic Natural=Bolu kukus da
 pasar|Old Chang Kee=Curry puff.
 @4|Maggiore
 mie|Mie Kepiting Shanghai 168=Mi kepiting.;Bakmi Ahma;Bakmi Congkee;Bakmi Tjin Tjang;Bakso Bogi=Bakso.;Bakso Jago CS=Bakso.
-chinese|Bigfu Restaurant;VJ Family Chinese Food;Kwetiau Laopan=Kwetiau.;HAKA Dimsum=Dimsum.;Kim San 888 Kitchen*
+chinese|Bigfu Restaurant;VJ Family Chinese Food;Kwetiau Laopan=Kwetiau.;Kim San 888 Kitchen*
 nusantara|Ayam Goreng Kak Nur=Ayam goreng.;Crush Sambalku;Nasi Bali Cempaka=Masakan Bali.;Pempek Kaka 17=Pempek.;Dapur Mak Onenk;Ayam Sedari Dulu=Olahan ayam.;Warung Bali Bli Gung=Babi guling Bali.*;Cozy Resto
 thai|Pho Bac=Pho Vietnam.
-jepang|Nagaru Ramen=Ramen.
-barat|Broodjie=Roti isi.;The Hot Circle Resto & Cafe=Restoran dan kafe.;A&W=Burger dan ayam goreng.;Frankfurter Ribs=Iga.;Noema Dining=Kafe, makan malam, dan koktail.
-kopi|The Sanctuary Matcha & Coffee=Matcha dan kopi.;Monolatte;Dee's Coffee & Eatery;TKP (Titik Kumpul Prioritas)=Tempat nongkrong.;Goffee Maggiore;KDRT (Kopitiam Djadoel Pak eRTe)=Kopitiam.;Kopi Es Tak Kie=Es kopi.
+barat|The Hot Circle Resto & Cafe=Restoran dan kafe.;A&W=Burger dan ayam goreng.;Frankfurter Ribs=Iga.;Noema Dining=Kafe, makan malam, dan koktail.
+kopi|The Sanctuary Matcha & Coffee=Matcha dan kopi.;Monolatte;Dee's Coffee & Eatery;TKP (Titik Kumpul Prioritas)=Tempat nongkrong.;KDRT (Kopitiam Djadoel Pak eRTe)=Kopitiam.;Kopi Es Tak Kie=Es kopi.
 es|Tianlala=Teh dan es krim.;Bingxue=Teh dan es krim.
 roti|MK Patisserie;Karrai Bake House;Plump;Triple Bread;Beckett Bakehouse=Salt bread dan pastry.;Ceci et Cela;Comeback Donuts=Bomboloni.
 @8|Aniva
 mie|Cerita Bakmi;Bakmi Keriting Singa;Bakso Si Sam Soel=Bakso.;Kedai Bakso Benhil & Coffee=Bakso dan kopi.;Pangsit Mie Palu=Pangsit mi Palu.;Indomie Bangladesh Agam=Indomie bangladesh.
-chinese|Hooyee;Haochichealsea;Mala Kitchen=Masakan mala.;Krispy Pork=Olahan babi.*
-nusantara|Pecel Merapi=Pecel.;Pawon Tumbuk;Ayam Rebus Kencana=Ayam rebus.;Warteg Terang Bahari=Warteg.;Ayam Basah Bandung Ce'Unah=Ayam goreng Bandung.;Pempek Kenari=Pempek.;Manado Hot Plate=Masakan Manado.*;Bakwan Ngagel Signature=Bakwan.;Potteria=Claypot.;Kedai Podjokan
+chinese|Hooyee;Krispy Pork=Olahan babi.*
+nusantara|Pecel Merapi=Pecel.;Pawon Tumbuk;Ayam Rebus Kencana=Ayam rebus.;Warteg Terang Bahari=Warteg.;Ayam Basah Bandung Ce'Unah=Ayam goreng Bandung.;Pempek Kenari=Pempek.;Manado Hot Plate=Masakan Manado.*;Bakwan Ngagel Signature=Bakwan.;Kedai Podjokan
 seafood|Pondok Seafood Warisan
 jepang|Tsuruya Curry House=Kari Jepang.;Omija
 barat|Super Rico=Taco dan Mexican fusion.
@@ -59,14 +58,13 @@ pasar|Bighai Martabak=Martabak.;Old Chang Kee=Curry puff.;Chamony;TBK Indah Nata
 @3|Sorrento
 chinese|Tanghuo Kung Fu Malatang=Malatang.
 nusantara|Atu Dua Iga=Olahan iga.
-kopi|HighCup Coffee & Eateries=Kafe.;Atmospace=Kafe.
-roti|Tous Les Jours
+kopi|HighCup Coffee & Eateries=Kafe.
 @6|Pisa Grande
 jepang|Donburi Ichiya=Donburi.
 nusantara|Resto Kedai Yo;Ayam Ponggol=Ayam bumbu merah.;Mabowl=Rice bowl lokal.
 barat|Red District
 @13|Goldfinch dan The Springs
-nusantara|ZIBAA Kafe Indonesia;Ayam Goreng Maklin=Ayam goreng dan ayam basah.;Tempong Mbok=Nasi tempong.
+nusantara|Ayam Goreng Maklin=Ayam goreng dan ayam basah.;Tempong Mbok=Nasi tempong.
 mie|Kionghee Misua=Misua.*
 kopi|Fukwong Kopitiam=Kopitiam Peranakan.*
 barat|Heavenly Treasure
@@ -79,12 +77,12 @@ chinese|Hokee Hong Kong Cafe=Kafe ala Hong Kong.
 @14|Hampton
 seafood|Bandar Tuna=Olahan tuna.
 chinese|Eric's Food Club=Olahan babi.*;Ceng Li=Chinese food dan kopitiam.*;Wuji
-nusantara|House of Siram=Nasi siram.;Lok Gitew=Lok-lok dan comfort food.;Sebakoel Rasa;BokBok=Ayam goreng.;Geng Ayam=Olahan ayam.;Tjip Itjip=Ayam lengkuas dan soto banjar.;Semuran=Aneka semur.;Dapur Waris;Negarasa=Masakan Indonesia, Malaysia, dan Filipina.
+nusantara|Lok Gitew=Lok-lok dan comfort food.;Sebakoel Rasa;BokBok=Ayam goreng.;Geng Ayam=Olahan ayam.;Tjip Itjip=Ayam lengkuas dan soto banjar.;Semuran=Aneka semur.;Dapur Waris;Negarasa=Masakan Indonesia, Malaysia, dan Filipina.
 jepang|Zuru Zuru Ramen=Ramen.
 barat|Maui Poke Bar=Poke bowl.;Mr. GRÉ=Tempat nongkrong.
 kopi|INI Cafe=Kafe.
 es|MIZOU Matcha Maison=Matcha.;Coolorie Gelato=Gelato.
-roti|Summercake & Coffee=Kue dan cookies.;Für Himmel=Kafe kue.;Epiz Waffle=Waffle.
+roti|Für Himmel=Kafe kue.;Epiz Waffle=Waffle.
 @7|Verona Junction
 roti|Origins Bakery by MadMilk=Salt bread.
 kopi|Amato Kissaten=Kafe ala Jepang.
@@ -109,7 +107,7 @@ barat|Spaghetto Pasta Lounge=Pasta.
 mie|Bakmi Kwok
 es|Es Durian Iko Gantinyo=Es durian.;Miyuki Dessert Bar=Dessert.
 @5|Gading Serpong
-nusantara|Babah Ramu;RM Ayam Kremes Bu Tjondro=Ayam kremes.;Padang Merdeka=Masakan Padang.;Lawuhan Resto=Masakan Pekalongan dan seafood.;Ayam Gepuk Pak Gembus=Ayam gepuk.;Taman Santap Rumah Kayu;Hagokitchen;Kampung Kecil;Logs and Pebbles;Koki=Restoran.
+nusantara|Babah Ramu;RM Ayam Kremes Bu Tjondro=Ayam kremes.;Padang Merdeka=Masakan Padang.;Lawuhan Resto=Masakan Pekalongan dan seafood.;Ayam Gepuk Pak Gembus=Ayam gepuk.;Taman Santap Rumah Kayu;Hagokitchen;Logs and Pebbles;Koki=Restoran.
 chinese|Angke;Imperial Kitchen & Dimsum=Dimsum dan Chinese food.
 barat|McDonald's=Burger dan ayam goreng, 24 jam.;KFC=Ayam goreng cepat saji.;Pizza Hut=Pizza.;Restoran A&W=Burger dan ayam goreng, 24 jam.;Clique=Bar.;Enigma=Bar.;Escape=Bar dan karaoke.;Twelve°=Bar.;Helen's=Bar, buka malam.;Blue Stork=Restoran, buka malam.;Hey Beach=Restoran dan tempat nongkrong.
 kopi|Starbucks;Kopi Kenangan
@@ -125,7 +123,7 @@ nusantara|Waroeng SS Spesial Sambal=Aneka sambal.
 mie|Pangsit Mie Palu=Pangsit mi Palu.
 pasar|Martabak Bangka=Martabak.
 @1|Ruko di Scientia
-barat|McDonald's=Burger dan ayam goreng, 24 jam.;Richeese Factory=Ayam pedas saus keju.;Parison=Masakan internasional.
+barat|McDonald's=Burger dan ayam goreng, 24 jam.;Parison=Masakan internasional.
 @0|Paramount Glaze
 kopi|Jovee's Social Haus=Kopitiam dan masakan internasional.
 @12|Ruko 7CS
@@ -134,13 +132,11 @@ seafood|Ngikan Yuk=Olahan ikan sambal.
 chinese|Kwetiau Sapi Achai=Kwetiau sapi.
 nusantara|Cham Cham Chicken=Olahan ayam.
 @4|Maggiore Square
-roti|Choux Lala=Kue sus.
 jepang|Funaya Sushi=Sushi.
 pasar|Maggiore Fresh Market=Pasar segar.
 @3|Dekat Ruko Sorrento
 chinese|Hong Kong Bay
 barat|Porky's=Steak dan olahan babi.*
-kopi|Dec.=Kafe.
 @6|Ruko Pisa Grande
 mie|Bakmi Along*
 @8|Ruko Aniva
@@ -149,6 +145,22 @@ jepang|Kawa Sushi=Sushi.
 pasar|Salsa Food City=Pusat jajanan.
 @14|Hampton Avenue
 kopi|PIKA Pilates & Cafe=Kafe.
+@18|The Hood
+kopi|Again Coffee Sound;Good Hope Cafe=Kafe.;Hobo=Kuliner dan kopi.;Orange Coffee Roastery;Rumah Sangray
+thai|Baan Charoen=Kopitiam Thailand.
+roti|Bake Corner
+jepang|Bap It Up=Masakan Korea, sotbap.;Japanese Concept by Kamono;Kaze=Matcha dan masakan Jepang.;Yaki=Panggangan ala Jepang.;Yukito
+es|Chagee=Minuman teh.;Dum Dum=Thai tea.;Hanbingsoul=Bingsu Korea.;T'chew Handmade=Dessert.;Teazzi=Minuman teh.;Udders Ice Cream=Es krim.
+barat|Con Con Chicken & Coffee=Ayam goreng dan kopi.;Kembang Deli=Deli.
+seafood|Nama Fish Market
+nusantara|Abu and Bulat=Restoran.;Teras Lakon=Restoran.
+@18|Taman Rasa
+nusantara|Nasi Goreng Suroboyo 99=Nasi goreng.;Sop Kambing & Sate Kambing Bang Adung=Sop dan sate kambing.
+pasar|Bubisop Bubur Babi dan Sop=Bubur dan sop babi.*;Choipan & Kembang Tahu Pontianak 85=Choipan dan kembang tahu.
+barat|Meatime Steak=Steak.
+jepang|Japanese Food Azami
+seafood|Seafood Pak Bondan
+es|Es Sinar Garut=Es tradisional.
 `.trim().split('\n').forEach(b => {
   if (b[0] === '@') { const [i, l] = b.slice(1).split('|'); z = KAWASAN[i]; a = l; return; }
   const [k, isi] = b.split('|');
